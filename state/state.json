@@ -829,6 +829,22 @@
    "status": "baru",
    "gagal": 0,
    "waktu_tayang": "Jumat 27/11 23:59"
+  },
+  "29df7d7938": {
+   "nama": "Krayon Heppi POP 1 12 Warna",
+   "status": "pratinjau",
+   "gagal": 0,
+   "waktu_tayang": "Minggu 29/11 12:00",
+   "dari_sheet": true,
+   "poster": "29df7d7938-4622fb6b8f.jpg",
+   "sumber_gambar": "https://drive.google.com/file/d/1n7kv5dIpDf1Q8SRAFNRS21PPbNRSrXZU/view",
+   "hash": "4622fb6b8f"
+  },
+  "2b5c9acb1e": {
+   "nama": "Krayon Cinnamorrol Isi 12",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Minggu 29/11 23:59"
   }
  },
  "error_terkirim": [
