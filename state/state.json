@@ -817,12 +817,15 @@
   },
   "f2c7a27968": {
    "nama": "Misteri Surat Tanpa Nama Part 8",
-   "status": "menunggu_tayang",
+   "status": "terposting",
    "gagal": 0,
    "waktu_tayang": "Minggu 29/11 17:00",
    "hash": "8770e841be",
    "ingat_render": "2026-11-27T17:01:25.079172+07:00",
-   "dirender": true
+   "dirender": true,
+   "cara": "api",
+   "link_ig": "https://www.instagram.com/reel/DgUkU0kIcM3/",
+   "waktu_posting": "2026-11-29T17:01:20.857399+07:00"
   },
   "aa8668f6a8": {
    "nama": "Krayon Ulir Kuromi 12color",
