@@ -10,6 +10,38 @@
    "tokoh": [
     {
      "id": "bima_bebas",
+     "ekspresi": "serius",
+     "posisi": "kiri",
+     "masuk": ""
+    },
+    {
+     "id": "laras",
+     "ekspresi": "serius",
+     "posisi": "tengah",
+     "masuk": ""
+    }
+   ],
+   "objek": null,
+   "efek": [
+    "angin"
+   ],
+   "urutan": [
+    {
+     "tokoh": "narator",
+     "ucap": "Pagi di bawah pohon beringin. Rahasia yang terkubur akhirnya terbuka.",
+     "emosi": "pelan, dramatis",
+     "ekspresi": ""
+    }
+   ]
+  },
+  {
+   "latar": "beringin",
+   "waktu": "pagi",
+   "kamera": "geser",
+   "kilas_balik": false,
+   "tokoh": [
+    {
+     "id": "bima_bebas",
      "ekspresi": "kaget",
      "posisi": "kiri",
      "masuk": ""
@@ -29,16 +61,9 @@
    ],
    "objek": null,
    "efek": [
-    "langkah",
-    "angin"
+    "langkah"
    ],
    "urutan": [
-    {
-     "tokoh": "narator",
-     "ucap": "Pagi di bawah pohon beringin. Rahasia yang terkubur akhirnya terbuka.",
-     "emosi": "pelan, dramatis",
-     "ekspresi": ""
-    },
     {
      "tokoh": "narator",
      "ucap": "Sosok berjaket hitam itu perlahan melangkah keluar dari balik pagar.",
