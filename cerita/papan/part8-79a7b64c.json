@@ -1,0 +1,201 @@
+{
+ "part": 8,
+ "judul": "Bintang Kecil (Final)",
+ "adegan": [
+  {
+   "latar": "galian",
+   "waktu": "pagi",
+   "kamera": "zoom_in",
+   "kilas_balik": false,
+   "tokoh": [
+    {
+     "id": "bima_bebas",
+     "ekspresi": "kaget",
+     "posisi": "kiri",
+     "masuk": ""
+    },
+    {
+     "id": "rani",
+     "ekspresi": "sedih",
+     "posisi": "kanan",
+     "masuk": ""
+    }
+   ],
+   "objek": null,
+   "efek": [
+    "angin"
+   ],
+   "urutan": [
+    {
+     "tokoh": "narator",
+     "ucap": "Pagi di bawah pohon beringin. Rahasia yang terkubur akhirnya terbuka.",
+     "emosi": "pelan, dramatis",
+     "ekspresi": ""
+    },
+    {
+     "tokoh": "bima_bebas",
+     "ucap": "…Tante Rani?",
+     "emosi": "terkejut, ragu",
+     "ekspresi": "kaget"
+    },
+    {
+     "jeda": 0.8
+    },
+    {
+     "tokoh": "rani",
+     "ucap": "Maaf, Bima. Tante nggak pernah cerita.",
+     "emosi": "lembut, menyesal",
+     "ekspresi": "sedih"
+    }
+   ]
+  },
+  {
+   "latar": "galian",
+   "waktu": "pagi",
+   "kamera": "diam",
+   "kilas_balik": false,
+   "tokoh": [
+    {
+     "id": "rani",
+     "ekspresi": "serius",
+     "posisi": "kiri",
+     "masuk": ""
+    },
+    {
+     "id": "hadi_bebas",
+     "ekspresi": "sedih",
+     "posisi": "kanan",
+     "masuk": ""
+    }
+   ],
+   "objek": null,
+   "efek": [
+    "kertas"
+   ],
+   "urutan": [
+    {
+     "tokoh": "rani",
+     "ucap": "Aku pulang buat ngurus Bima. Tapi aku nggak berani nyapa kalian. Jadi… aku pakai cara lama kita.",
+     "emosi": "tenang, berkaca-kaca",
+     "ekspresi": "serius"
+    },
+    {
+     "jeda": 1.0
+    },
+    {
+     "tokoh": "hadi_bebas",
+     "ucap": "Rani… yang salah itu aku. Maaf.",
+     "emosi": "berat, penuh penyesalan",
+     "ekspresi": "sedih"
+    }
+   ]
+  },
+  {
+   "latar": "galian",
+   "waktu": "pagi",
+   "kamera": "geser",
+   "kilas_balik": false,
+   "tokoh": [
+    {
+     "id": "laras",
+     "ekspresi": "senang",
+     "posisi": "kiri",
+     "masuk": ""
+    },
+    {
+     "id": "rani",
+     "ekspresi": "senang",
+     "posisi": "tengah",
+     "masuk": ""
+    },
+    {
+     "id": "hadi_bebas",
+     "ekspresi": "senang",
+     "posisi": "kanan",
+     "masuk": ""
+    }
+   ],
+   "objek": null,
+   "efek": [
+    "jantung"
+   ],
+   "urutan": [
+    {
+     "tokoh": "narator",
+     "ucap": "Lima belas tahun. Satu teka-teki. Dan tiga sahabat yang akhirnya pulang.",
+     "emosi": "hangat, lega",
+     "ekspresi": ""
+    }
+   ]
+  },
+  {
+   "latar": "galian",
+   "waktu": "pagi",
+   "kamera": "zoom_out",
+   "kilas_balik": false,
+   "tokoh": [
+    {
+     "id": "dinda_bebas",
+     "ekspresi": "bingung",
+     "posisi": "kiri",
+     "masuk": ""
+    },
+    {
+     "id": "raka_bebas",
+     "ekspresi": "senang",
+     "posisi": "kanan",
+     "masuk": ""
+    }
+   ],
+   "objek": null,
+   "efek": [
+    "langkah"
+   ],
+   "urutan": [
+    {
+     "tokoh": "dinda_bebas",
+     "ucap": "Jadi… misterinya selesai?",
+     "emosi": "penasaran",
+     "ekspresi": "bingung"
+    },
+    {
+     "tokoh": "raka_bebas",
+     "ucap": "Selesai, Din.",
+     "emosi": "lega",
+     "ekspresi": "senang"
+    }
+   ]
+  },
+  {
+   "latar": "depan",
+   "waktu": "pagi",
+   "kamera": "diam",
+   "kilas_balik": false,
+   "tokoh": [],
+   "objek": {
+    "jenis": "amplop",
+    "tulisan": "Musim 2 · Segera"
+   },
+   "efek": [
+    "deg",
+    "petir"
+   ],
+   "urutan": [
+    {
+     "tokoh": "narator",
+     "ucap": "Atau… belum?",
+     "emosi": "misterius, menegangkan",
+     "ekspresi": "takut"
+    },
+    {
+     "teks": "Musim 2 · Segera"
+    }
+   ]
+  }
+ ],
+ "_dibuat": {
+  "model": "gemini-flash-lite-latest",
+  "arahan": "",
+  "waktu": "2026-11-29 08:08"
+ }
+}
