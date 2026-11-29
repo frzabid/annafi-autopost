@@ -677,9 +677,13 @@
   },
   "5454f9e888": {
    "nama": "Krayon Cinnamorrol Isi 12",
-   "status": "baru",
+   "status": "pratinjau",
    "gagal": 0,
-   "waktu_tayang": "Minggu 29/11 12:00"
+   "waktu_tayang": "Minggu 29/11 12:00",
+   "dari_sheet": true,
+   "poster": "5454f9e888-0bfa8fb91a.jpg",
+   "sumber_gambar": "https://drive.google.com/file/d/1mmczMGH29i7gxBIVqpbIRDlayR-CW_NQ/view",
+   "hash": "0bfa8fb91a"
   },
   "d9a39d842d": {
    "nama": "Gunting Joyko Sc- 838",
