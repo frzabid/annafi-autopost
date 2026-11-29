@@ -850,6 +850,120 @@
    "status": "baru",
    "gagal": 0,
    "waktu_tayang": "Minggu 29/11 23:59"
+  },
+  "66724b21e6": {
+   "nama": "Tips Fokus Belajar Menghadapi Ujian",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Senin 30/11 19:00"
+  },
+  "55b0421adb": {
+   "nama": "Pensil Joyko 2B P-8132",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Senin 30/11 23:59"
+  },
+  "cd248fe312": {
+   "nama": "Penghapus Joyko ER-106",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Senin 30/11 23:59"
+  },
+  "5cb664e23f": {
+   "nama": "Papan Dada Sunshine",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Selasa 01/12 07:00"
+  },
+  "ccad24e381": {
+   "nama": "Calc Joyko CC-63ACO",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Selasa 01/12 12:00"
+  },
+  "c60405562c": {
+   "nama": "Persiapan Perlengkapan Penting Ujian Sekolah",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Selasa 01/12 19:00"
+  },
+  "2760e1e885": {
+   "nama": "Buku Tulis Sidu 32",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Rabu 02/12 07:00"
+  },
+  "d9360d5e76": {
+   "nama": "Bolpen Kenko Easy Gel 0.5MM",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Rabu 02/12 12:00"
+  },
+  "240ec02f97": {
+   "nama": "Teknik Mencatat Rangkuman Materi Belajar",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Rabu 02/12 19:00"
+  },
+  "7dbd35c4da": {
+   "nama": "Penggaris Butterfly 20cm",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Kamis 03/12 07:00"
+  },
+  "c4be2c8113": {
+   "nama": "Stipo Kertas Joyko CT-522",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Kamis 03/12 12:00"
+  },
+  "e002d54d99": {
+   "nama": "Buku Gambar Forte A4",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Jumat 04/12 07:00"
+  },
+  "a09c34c3fc": {
+   "nama": "Krayon Joyko 12 Hexagonal",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Jumat 04/12 12:00"
+  },
+  "20c4fad29c": {
+   "nama": "Menjaga Kesehatan Mental Selama Pekan Ujian",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Jumat 04/12 19:00"
+  },
+  "4077d57be5": {
+   "nama": "Sticky Note Kotak Besar 3X3 Inch",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Sabtu 05/12 07:00"
+  },
+  "7fd4e73ba1": {
+   "nama": "Memo Stick MMS-11",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Sabtu 05/12 12:00"
+  },
+  "8b60380b1a": {
+   "nama": "Kebiasaan Baik Setelah Selesai Ujian",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Sabtu 05/12 19:00"
+  },
+  "bee309f920": {
+   "nama": "Gunting Joyko SC-838 Sg",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Minggu 06/12 07:00"
+  },
+  "22bb18c252": {
+   "nama": "Lem Stick Joyko GS-100",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Minggu 06/12 12:00"
   }
  },
  "error_terkirim": [
@@ -875,7 +989,7 @@
   "c1cabff3",
   "cb6d832e"
  ],
- "cek_foto": "29/11/2026",
+ "cek_foto": "30/11/2026",
  "reel_dirender": {
   "5": true,
   "6": true,
