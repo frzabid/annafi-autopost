@@ -49,6 +49,7 @@ LATAR = {
 LEBAR = {"depan_buka", "depan", "depan_malam", "dalam", "beringin"}  # tokoh tampil seluruh badan
 TANGGAL_AMPLOP_TUA = "12-03-2011"  # tanggal di amplop tua (Part 1: "tanggalnya lima belas tahun lalu")
 OBJEK = {"amplop": "amplop krem bergambar bintang biru", "amplop_tua": "amplop tua kekuningan",
+         "amplop_hitam": "amplop hitam bertanda bulan sabit (hanya penutup Part 8)",
          "surat": "kertas surat bertulisan tangan"}
 KAMERA = ["diam", "zoom_in", "zoom_out", "geser", "goyang"]
 EFEK = {"bel": 1.6, "klik": 0.2, "kertas": 0.6, "deg": 1.4, "langkah": 1.6, "lari": 1.4, "jantung": 2.4,
@@ -203,7 +204,7 @@ def adegan_html(a, idx, info_part):
         tulis_mulai = a.get("_teks_pertama", 0.5)
         tulisan = _esc(ob.get("tulisan") or (TANGGAL_AMPLOP_TUA if ob["jenis"] == "amplop_tua" else ""))
         if a["latar"] in ("pintu_bawah", "bawah_mesin"):
-            gambar = T.amplop(440, tua=ob["jenis"] == "amplop_tua")
+            gambar = T.amplop(440, tua=ob["jenis"] == "amplop_tua", hitam=ob["jenis"] == "amplop_hitam")
             gerak = ("from{transform:translateY(-420px) rotate(-2deg)}to{transform:translateY(0) rotate(-8deg)}"
                      if a["latar"] == "pintu_bawah" else "from{transform:translateY(-110px) scale(.92);opacity:.2}to{transform:rotate(-4deg)}")
             css.append(f"#ob{{position:absolute;left:320px;top:1090px;filter:drop-shadow(0 18px 14px rgba(0,0,0,.3));"
@@ -214,8 +215,8 @@ def adegan_html(a, idx, info_part):
                 kertas = ('<div style="width:860px;height:640px;background:#fbf6e8;border-radius:10px;'
                           'background-image:repeating-linear-gradient(#0000 0 70px,#d9cfb8 70px 72px);box-shadow:0 20px 50px rgba(0,0,0,.35)"></div>')
             else:
-                kertas = T.amplop(860, tua=ob["jenis"] == "amplop_tua", depan=True)
-            warna = "#6b4a1f" if ob["jenis"] == "amplop_tua" else "#1E3A6B"
+                kertas = T.amplop(860, tua=ob["jenis"] == "amplop_tua", depan=True, hitam=ob["jenis"] == "amplop_hitam")
+            warna = "#6b4a1f" if ob["jenis"] == "amplop_tua" else "#e8e8ee" if ob["jenis"] == "amplop_hitam" else "#1E3A6B"
             redup = '<div class="lapis" style="background:rgba(0,0,0,.35)"></div>' if lebar else ""
             css.append(f"#obw{{position:absolute;left:{'222' if lebar else '110'}px;top:{'420' if lebar else '470'}px;width:860px;"
                        f"transform:scale({'.74' if lebar else '1'});transform-origin:0 0}}"

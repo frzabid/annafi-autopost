@@ -3,7 +3,7 @@
  "judul": "Bintang Kecil (Final)",
  "adegan": [
   {
-   "latar": "galian",
+   "latar": "beringin",
    "waktu": "pagi",
    "kamera": "zoom_in",
    "kilas_balik": false,
@@ -15,14 +15,21 @@
      "masuk": ""
     },
     {
+     "id": "laras",
+     "ekspresi": "kaget",
+     "posisi": "tengah",
+     "masuk": ""
+    },
+    {
      "id": "rani",
      "ekspresi": "sedih",
      "posisi": "kanan",
-     "masuk": ""
+     "masuk": "kanan"
     }
    ],
    "objek": null,
    "efek": [
+    "langkah",
     "angin"
    ],
    "urutan": [
@@ -31,6 +38,15 @@
      "ucap": "Pagi di bawah pohon beringin. Rahasia yang terkubur akhirnya terbuka.",
      "emosi": "pelan, dramatis",
      "ekspresi": ""
+    },
+    {
+     "tokoh": "narator",
+     "ucap": "Sosok berjaket hitam itu perlahan melangkah keluar dari balik pagar.",
+     "emosi": "pelan, menegangkan",
+     "ekspresi": ""
+    },
+    {
+     "jeda": 1.0
     },
     {
      "tokoh": "bima_bebas",
@@ -50,7 +66,7 @@
    ]
   },
   {
-   "latar": "galian",
+   "latar": "beringin",
    "waktu": "pagi",
    "kamera": "diam",
    "kilas_balik": false,
@@ -87,11 +103,14 @@
      "ucap": "Rani… yang salah itu aku. Maaf.",
      "emosi": "berat, penuh penyesalan",
      "ekspresi": "sedih"
+    },
+    {
+     "jeda": 1.2
     }
    ]
   },
   {
-   "latar": "galian",
+   "latar": "beringin",
    "waktu": "pagi",
    "kamera": "geser",
    "kilas_balik": false,
@@ -125,11 +144,14 @@
      "ucap": "Lima belas tahun. Satu teka-teki. Dan tiga sahabat yang akhirnya pulang.",
      "emosi": "hangat, lega",
      "ekspresi": ""
+    },
+    {
+     "jeda": 1.5
     }
    ]
   },
   {
-   "latar": "galian",
+   "latar": "beringin",
    "waktu": "pagi",
    "kamera": "zoom_out",
    "kilas_balik": false,
@@ -163,6 +185,9 @@
      "ucap": "Selesai, Din.",
      "emosi": "lega",
      "ekspresi": "senang"
+    },
+    {
+     "jeda": 1.0
     }
    ]
   },
@@ -173,8 +198,8 @@
    "kilas_balik": false,
    "tokoh": [],
    "objek": {
-    "jenis": "amplop",
-    "tulisan": "Musim 2 · Segera"
+    "jenis": "amplop_hitam",
+    "tulisan": ""
    },
    "efek": [
     "deg",
@@ -182,13 +207,28 @@
    ],
    "urutan": [
     {
+     "teks": "Keesokan paginya..."
+    },
+    {
      "tokoh": "narator",
      "ucap": "Atau… belum?",
      "emosi": "misterius, menegangkan",
-     "ekspresi": "takut"
+     "ekspresi": ""
+    },
+    {
+     "jeda": 0.8
     },
     {
      "teks": "Musim 2 · Segera"
+    },
+    {
+     "jeda": 0.6
+    },
+    {
+     "teks": "Menurutmu, siapa pengirim amplop hitam itu? 👇"
+    },
+    {
+     "jeda": 2.0
     }
    ]
   }

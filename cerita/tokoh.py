@@ -67,10 +67,11 @@ def laras_dada(ekspresi: str = "kaget") -> str:
     </svg>'''
 
 
-def amplop(lebar: int = 360, tua: bool = False, depan: bool = False) -> str:
-    """depan=True: sisi depan (tanpa lipatan) dengan bintang di pojok, untuk close-up tulisan."""
-    kertas = "#D6BC82" if tua else "#F4E7C8"
-    garis = "#A88A4E" if tua else "#E2CFA4"
+def amplop(lebar: int = 360, tua: bool = False, depan: bool = False, hitam: bool = False) -> str:
+    """depan=True: sisi depan (tanpa lipatan) dengan bintang di pojok, untuk close-up tulisan.
+    hitam=True: amplop hitam bertanda bulan sabit perak (penutup Part 8 / Musim 2)."""
+    kertas = "#16161a" if hitam else "#D6BC82" if tua else "#F4E7C8"
+    garis = "#3a3a42" if hitam else "#A88A4E" if tua else "#E2CFA4"
     noda = ('<circle cx="70" cy="190" r="34" fill="#a07a3a" opacity=".18"/><circle cx="300" cy="60" r="22" fill="#a07a3a" opacity=".15"/>'
             '<path d="M4 120 L30 112 L22 140Z" fill="#00000014"/>') if tua else ""
     if depan:
@@ -79,6 +80,9 @@ def amplop(lebar: int = 360, tua: bool = False, depan: bool = False) -> str:
     else:
         isi = (f'<path d="M8 10 L180 132 L352 10" stroke="{garis}" stroke-width="5" fill="none"/>'
                '<path d="M180 150 l9 19 21 3 -15 15 4 21 -19 -10 -19 10 4 -21 -15 -15 21 -3z" fill="#1E3A6B"/>')
+    if hitam:
+        bulan = ('<circle cx="{0}" cy="{1}" r="{2}" fill="#d8dde6"/><circle cx="{3}" cy="{4}" r="{2}" fill="#16161a"/>')
+        isi = isi.replace('fill="#1E3A6B"', 'fill="none"') + (bulan.format(172, 120, 46, 192, 106) if depan else bulan.format(180, 172, 24, 193, 164))
     return f'''<svg viewBox="0 0 360 240" width="{lebar}" xmlns="http://www.w3.org/2000/svg">
     <rect x="4" y="4" width="352" height="232" rx="10" fill="{kertas}" stroke="{garis}" stroke-width="4"/>
     {noda}{isi}
