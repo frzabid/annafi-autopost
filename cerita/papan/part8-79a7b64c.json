@@ -78,7 +78,37 @@
      "ucap": "…Tante Rani?",
      "emosi": "terkejut, ragu",
      "ekspresi": "kaget"
+    }
+   ]
+  },
+  {
+   "latar": "beringin",
+   "waktu": "pagi",
+   "kamera": "zoom_in",
+   "kilas_balik": false,
+   "tokoh": [
+    {
+     "id": "bima_bebas",
+     "ekspresi": "kaget",
+     "posisi": "kiri",
+     "masuk": ""
     },
+    {
+     "id": "laras",
+     "ekspresi": "kaget",
+     "posisi": "tengah",
+     "masuk": ""
+    },
+    {
+     "id": "rani",
+     "ekspresi": "sedih",
+     "posisi": "kanan",
+     "masuk": ""
+    }
+   ],
+   "objek": null,
+   "efek": ["deg"],
+   "urutan": [
     {
      "jeda": 0.8
     },
