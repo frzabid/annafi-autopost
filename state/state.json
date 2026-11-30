@@ -871,9 +871,13 @@
   },
   "5cb664e23f": {
    "nama": "Papan Dada Sunshine",
-   "status": "baru",
+   "status": "pratinjau",
    "gagal": 0,
-   "waktu_tayang": "Selasa 01/12 07:00"
+   "waktu_tayang": "Selasa 01/12 07:00",
+   "dari_sheet": false,
+   "poster": "5cb664e23f-4b09ca9754.jpg",
+   "sumber_gambar": "https://down-id.img.susercontent.com/file/id-11134207-7rasj-m1hy7pr3q0d800",
+   "hash": "4b09ca9754"
   },
   "ccad24e381": {
    "nama": "Calc Joyko CC-63ACO",
