@@ -883,9 +883,19 @@
   },
   "c60405562c": {
    "nama": "Persiapan Perlengkapan Penting Ujian Sekolah",
-   "status": "baru",
+   "status": "menunggu",
    "gagal": 0,
-   "waktu_tayang": "Selasa 01/12 19:00"
+   "waktu_tayang": "Selasa 01/12 19:00",
+   "poster": "c60405562c-711c2dbc45-1.jpg",
+   "slides": [
+    "c60405562c-711c2dbc45-1.jpg",
+    "c60405562c-711c2dbc45-2.jpg",
+    "c60405562c-711c2dbc45-3.jpg",
+    "c60405562c-711c2dbc45-4.jpg",
+    "c60405562c-711c2dbc45-5.jpg"
+   ],
+   "sumber_gambar": "",
+   "hash": "711c2dbc45"
   },
   "2760e1e885": {
    "nama": "Buku Tulis Sidu 32",
