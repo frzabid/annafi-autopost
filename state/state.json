@@ -980,6 +980,78 @@
    "status": "baru",
    "gagal": 0,
    "waktu_tayang": "Minggu 06/12 12:00"
+  },
+  "612c83d154": {
+   "nama": "Papan Dada Sunshine",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Selasa 01/12 23:59"
+  },
+  "7da6301829": {
+   "nama": "Calc Joyko CC-63ACO",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Selasa 01/12 23:59"
+  },
+  "2f83a2e781": {
+   "nama": "Buku Tulis Sidu 32",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Rabu 02/12 23:59"
+  },
+  "eaf109d6d8": {
+   "nama": "Bolpen Kenko Easy Gel 0.5MM",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Rabu 02/12 23:59"
+  },
+  "174956c6eb": {
+   "nama": "Penggaris Butterfly 20cm",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Kamis 03/12 23:59"
+  },
+  "b953013913": {
+   "nama": "Stipo Kertas Joyko CT-522",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Kamis 03/12 23:59"
+  },
+  "e9042edc01": {
+   "nama": "Buku Gambar Forte A4",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Jumat 04/12 23:59"
+  },
+  "e75a022285": {
+   "nama": "Krayon Joyko 12 Hexagonal",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Jumat 04/12 23:59"
+  },
+  "fb8a18c047": {
+   "nama": "Sticky Note Kotak Besar 3X3 Inch",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Sabtu 05/12 23:59"
+  },
+  "4624f45359": {
+   "nama": "Memo Stick MMS-11",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Sabtu 05/12 23:59"
+  },
+  "8521977a68": {
+   "nama": "Gunting Joyko SC-838 Sg",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Minggu 06/12 23:59"
+  },
+  "b4bbe906a3": {
+   "nama": "Lem Stick Joyko GS-100",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Minggu 06/12 23:59"
   }
  },
  "error_terkirim": [
@@ -1005,7 +1077,7 @@
   "c1cabff3",
   "cb6d832e"
  ],
- "cek_foto": "01/12/2026",
+ "cek_foto": "02/12/2026",
  "reel_dirender": {
   "5": true,
   "6": true,
