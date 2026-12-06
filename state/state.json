@@ -1055,9 +1055,13 @@
   },
   "8c9adbb6d2": {
    "nama": "Looseleaf Isi 50 Koala B5 Isi 50",
-   "status": "baru",
+   "status": "pratinjau",
    "gagal": 0,
-   "waktu_tayang": "Senin 07/12 07:00"
+   "waktu_tayang": "Senin 07/12 07:00",
+   "dari_sheet": false,
+   "poster": "8c9adbb6d2-1935f77c76.jpg",
+   "sumber_gambar": "",
+   "hash": "1935f77c76"
   },
   "25fbad0b12": {
    "nama": "Buku Tulis Halus Sidu 38",
