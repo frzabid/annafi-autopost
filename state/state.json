@@ -1052,6 +1052,120 @@
    "status": "baru",
    "gagal": 0,
    "waktu_tayang": "Minggu 06/12 23:59"
+  },
+  "8c9adbb6d2": {
+   "nama": "Looseleaf Isi 50 Koala B5 Isi 50",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Senin 07/12 07:00"
+  },
+  "25fbad0b12": {
+   "nama": "Buku Tulis Halus Sidu 38",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Senin 07/12 12:00"
+  },
+  "7ad33c49c3": {
+   "nama": "Cara Merapikan Meja Belajar Agar Fokus",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Senin 07/12 19:00"
+  },
+  "a98dccf591": {
+   "nama": "Penggaris Set",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Selasa 08/12 07:00"
+  },
+  "6f5af67fb2": {
+   "nama": "Stipo Kertas CT-522-02",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Selasa 08/12 12:00"
+  },
+  "ef51b2e42a": {
+   "nama": "Manfaat Pentingnya Evaluasi Catatan Belajar",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Selasa 08/12 19:00"
+  },
+  "bcee7f516d": {
+   "nama": "Map Jala POP1 Resleting",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Rabu 09/12 07:00"
+  },
+  "fcb7375b03": {
+   "nama": "Sticky Note 3X2 Inch",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Rabu 09/12 12:00"
+  },
+  "75bb4b4f68": {
+   "nama": "Bolpen Karakter Migo",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Kamis 10/12 07:00"
+  },
+  "59197349af": {
+   "nama": "Binder Clip Karakter",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Kamis 10/12 12:00"
+  },
+  "955fb72ccd": {
+   "nama": "Tips Menjaga Semangat Belajar Di Rumah",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Kamis 10/12 19:00"
+  },
+  "54adf762b8": {
+   "nama": "Gunting Joyko SC-848 (besar)",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Jumat 11/12 07:00"
+  },
+  "cec3914bc6": {
+   "nama": "Lem Joyko Gl w-04",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Jumat 11/12 12:00"
+  },
+  "3403fc770f": {
+   "nama": "Pentingnya Peran Guru Dalam Pendidikan",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Jumat 11/12 19:00"
+  },
+  "24ae8bd788": {
+   "nama": "Sketch Book A5 Spiral Joyko",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Sabtu 12/12 07:00"
+  },
+  "6cf6674ec6": {
+   "nama": "Kuas Cat Air No 7",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Sabtu 12/12 12:00"
+  },
+  "b341eb311d": {
+   "nama": "Ide Kegiatan Kreatif Mengisi Akhir Pekan",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Sabtu 12/12 19:00"
+  },
+  "df3170ae45": {
+   "nama": "Tepak Magnet Kalkulator",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Minggu 13/12 07:00"
+  },
+  "62f8841282": {
+   "nama": "Calc Atima 310",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Minggu 13/12 12:00"
   }
  },
  "error_terkirim": [
@@ -1077,7 +1191,7 @@
   "c1cabff3",
   "cb6d832e"
  ],
- "cek_foto": "06/12/2026",
+ "cek_foto": "07/12/2026",
  "reel_dirender": {
   "5": true,
   "6": true,
