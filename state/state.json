@@ -1067,9 +1067,20 @@
   },
   "7ad33c49c3": {
    "nama": "Cara Merapikan Meja Belajar Agar Fokus",
-   "status": "baru",
+   "status": "menunggu",
    "gagal": 0,
-   "waktu_tayang": "Senin 07/12 19:00"
+   "waktu_tayang": "Senin 07/12 19:00",
+   "poster": "7ad33c49c3-f88012fe19-1.jpg",
+   "slides": [
+    "7ad33c49c3-f88012fe19-1.jpg",
+    "7ad33c49c3-f88012fe19-2.jpg",
+    "7ad33c49c3-f88012fe19-3.jpg",
+    "7ad33c49c3-f88012fe19-4.jpg",
+    "7ad33c49c3-f88012fe19-5.jpg",
+    "7ad33c49c3-f88012fe19-6.jpg"
+   ],
+   "sumber_gambar": "",
+   "hash": "f88012fe19"
   },
   "a98dccf591": {
    "nama": "Penggaris Set",
