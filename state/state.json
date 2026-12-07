@@ -1071,7 +1071,7 @@
   },
   "7ad33c49c3": {
    "nama": "Cara Merapikan Meja Belajar Agar Fokus",
-   "status": "menunggu",
+   "status": "terlewat",
    "gagal": 0,
    "waktu_tayang": "Senin 07/12 19:00",
    "poster": "7ad33c49c3-f88012fe19-1.jpg",
@@ -1181,6 +1181,90 @@
    "status": "baru",
    "gagal": 0,
    "waktu_tayang": "Minggu 13/12 12:00"
+  },
+  "6c9169c4e1": {
+   "nama": "Looseleaf Isi 50 Koala B5 Isi 50",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Senin 07/12 23:59"
+  },
+  "6b81852050": {
+   "nama": "Buku Tulis Halus Sidu 38",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Senin 07/12 23:59"
+  },
+  "5a0bc5be4b": {
+   "nama": "Penggaris Set",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Selasa 08/12 23:59"
+  },
+  "2f34acd4c9": {
+   "nama": "Stipo Kertas CT-522-02",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Selasa 08/12 23:59"
+  },
+  "fc8d1bfeed": {
+   "nama": "Map Jala POP1 Resleting",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Rabu 09/12 23:59"
+  },
+  "018ee63abd": {
+   "nama": "Sticky Note 3X2 Inch",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Rabu 09/12 23:59"
+  },
+  "6eff53401e": {
+   "nama": "Bolpen Karakter Migo",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Kamis 10/12 23:59"
+  },
+  "5c721e2ca1": {
+   "nama": "Binder Clip Karakter",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Kamis 10/12 23:59"
+  },
+  "ed2f01c66e": {
+   "nama": "Gunting Joyko SC-848 (besar)",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Jumat 11/12 23:59"
+  },
+  "a4eea2fb36": {
+   "nama": "Lem Joyko Gl w-04",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Jumat 11/12 23:59"
+  },
+  "1b99feff51": {
+   "nama": "Sketch Book A5 Spiral Joyko",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Sabtu 12/12 23:59"
+  },
+  "dcda81be3c": {
+   "nama": "Kuas Cat Air No 7",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Sabtu 12/12 23:59"
+  },
+  "921401a452": {
+   "nama": "Tepak Magnet Kalkulator",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Minggu 13/12 23:59"
+  },
+  "9633179b8f": {
+   "nama": "Calc Atima 310",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Minggu 13/12 23:59"
   }
  },
  "error_terkirim": [
@@ -1206,7 +1290,7 @@
   "c1cabff3",
   "cb6d832e"
  ],
- "cek_foto": "07/12/2026",
+ "cek_foto": "08/12/2026",
  "reel_dirender": {
   "5": true,
   "6": true,
