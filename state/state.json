@@ -1100,9 +1100,20 @@
   },
   "ef51b2e42a": {
    "nama": "Manfaat Pentingnya Evaluasi Catatan Belajar",
-   "status": "baru",
+   "status": "menunggu",
    "gagal": 0,
-   "waktu_tayang": "Selasa 08/12 19:00"
+   "waktu_tayang": "Selasa 08/12 19:00",
+   "poster": "ef51b2e42a-2f2982ba75-1.jpg",
+   "slides": [
+    "ef51b2e42a-2f2982ba75-1.jpg",
+    "ef51b2e42a-2f2982ba75-2.jpg",
+    "ef51b2e42a-2f2982ba75-3.jpg",
+    "ef51b2e42a-2f2982ba75-4.jpg",
+    "ef51b2e42a-2f2982ba75-5.jpg",
+    "ef51b2e42a-2f2982ba75-6.jpg"
+   ],
+   "sumber_gambar": "",
+   "hash": "2f2982ba75"
   },
   "bcee7f516d": {
    "nama": "Map Jala POP1 Resleting",
