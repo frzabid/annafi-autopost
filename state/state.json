@@ -1141,9 +1141,20 @@
   },
   "955fb72ccd": {
    "nama": "Tips Menjaga Semangat Belajar Di Rumah",
-   "status": "baru",
+   "status": "menunggu",
    "gagal": 0,
-   "waktu_tayang": "Kamis 10/12 19:00"
+   "waktu_tayang": "Kamis 10/12 19:00",
+   "poster": "955fb72ccd-38a234629f-1.jpg",
+   "slides": [
+    "955fb72ccd-38a234629f-1.jpg",
+    "955fb72ccd-38a234629f-2.jpg",
+    "955fb72ccd-38a234629f-3.jpg",
+    "955fb72ccd-38a234629f-4.jpg",
+    "955fb72ccd-38a234629f-5.jpg",
+    "955fb72ccd-38a234629f-6.jpg"
+   ],
+   "sumber_gambar": "",
+   "hash": "38a234629f"
   },
   "54adf762b8": {
    "nama": "Gunting Joyko SC-848 (besar)",
