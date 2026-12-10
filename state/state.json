@@ -1170,9 +1170,20 @@
   },
   "3403fc770f": {
    "nama": "Pentingnya Peran Guru Dalam Pendidikan",
-   "status": "baru",
+   "status": "menunggu",
    "gagal": 0,
-   "waktu_tayang": "Jumat 11/12 19:00"
+   "waktu_tayang": "Jumat 11/12 19:00",
+   "poster": "3403fc770f-5f32f610b3-1.jpg",
+   "slides": [
+    "3403fc770f-5f32f610b3-1.jpg",
+    "3403fc770f-5f32f610b3-2.jpg",
+    "3403fc770f-5f32f610b3-3.jpg",
+    "3403fc770f-5f32f610b3-4.jpg",
+    "3403fc770f-5f32f610b3-5.jpg",
+    "3403fc770f-5f32f610b3-6.jpg"
+   ],
+   "sumber_gambar": "",
+   "hash": "5f32f610b3"
   },
   "24ae8bd788": {
    "nama": "Sketch Book A5 Spiral Joyko",
