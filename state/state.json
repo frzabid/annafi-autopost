@@ -1199,9 +1199,20 @@
   },
   "b341eb311d": {
    "nama": "Ide Kegiatan Kreatif Mengisi Akhir Pekan",
-   "status": "baru",
+   "status": "menunggu",
    "gagal": 0,
-   "waktu_tayang": "Sabtu 12/12 19:00"
+   "waktu_tayang": "Sabtu 12/12 19:00",
+   "poster": "b341eb311d-3cb0394ad8-1.jpg",
+   "slides": [
+    "b341eb311d-3cb0394ad8-1.jpg",
+    "b341eb311d-3cb0394ad8-2.jpg",
+    "b341eb311d-3cb0394ad8-3.jpg",
+    "b341eb311d-3cb0394ad8-4.jpg",
+    "b341eb311d-3cb0394ad8-5.jpg",
+    "b341eb311d-3cb0394ad8-6.jpg"
+   ],
+   "sumber_gambar": "",
+   "hash": "3cb0394ad8"
   },
   "df3170ae45": {
    "nama": "Tepak Magnet Kalkulator",
