@@ -44,7 +44,12 @@ def baca_sheet():
         if not config.DRY_RUN:
             sys.exit("SHEET_CSV_URL belum diisi di GitHub Secrets.")
         return sheet.load(str(ROOT / "contoh_jadwal.csv"))  # contoh hanya untuk uji coba
-    return sheet.load(config.SHEET_CSV_URL)
+    rows, x = sheet.load(config.SHEET_CSV_URL)
+    if not config.KATALOG_AKTIF:  # story katalog dimatikan: bot hanya memproses feed carousel (& reel)
+        for r in rows:
+            if r["format"] == "story":
+                r["tunda"] = True
+    return rows, x
 
 
 def fmt(dt):
