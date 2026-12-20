@@ -1309,6 +1309,114 @@
    "status": "baru",
    "gagal": 0,
    "waktu_tayang": "Minggu 13/12 23:59"
+  },
+  "aad2e5a946": {
+   "nama": "Amplop Lamaran T-308",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Senin 21/12 07:00"
+  },
+  "e0d462e8f7": {
+   "nama": "Bendera Merah Putih Plastik",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Senin 21/12 12:00"
+  },
+  "d32a9ab177": {
+   "nama": "LooseLeaf Joyko 100gsm B5 Isi 100",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Selasa 22/12 07:00"
+  },
+  "ce5acaf9e5": {
+   "nama": "Buku Gambar Sidu a3",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Selasa 22/12 12:00"
+  },
+  "7d4c5ae152": {
+   "nama": "Makna Kasih Sayang Di Hari Ibu",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Selasa 22/12 19:00"
+  },
+  "dbeee3a5f5": {
+   "nama": "Buku Tulis Vision Bigboss 38",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Rabu 23/12 07:00"
+  },
+  "9f49bc9a20": {
+   "nama": "Cat Air Acrylic Vanco CA-200",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Rabu 23/12 12:00"
+  },
+  "af7cd2930a": {
+   "nama": "Cara Menata Ruang Belajar Di Rumah",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Rabu 23/12 19:00"
+  },
+  "306330c31f": {
+   "nama": "Gunting Kenko sc-828",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Kamis 24/12 07:00"
+  },
+  "622260f019": {
+   "nama": "Dobel Tape Bening Hore 30mm X 2M",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Kamis 24/12 12:00"
+  },
+  "8336c08bd4": {
+   "nama": "Kalkulator Perisai PE-812BC",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Jumat 25/12 07:00"
+  },
+  "a9fd7e82d2": {
+   "nama": "Kawat Bulu",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Jumat 25/12 12:00"
+  },
+  "800750650c": {
+   "nama": "Selamat Hari Raya Natal Bersama Keluarga",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Jumat 25/12 19:00"
+  },
+  "8f87a53ec9": {
+   "nama": "Kertas Manila Warna Gelap",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Sabtu 26/12 07:00"
+  },
+  "883a913130": {
+   "nama": "Lem Fox Putih 150GR",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Sabtu 26/12 12:00"
+  },
+  "8b3150398c": {
+   "nama": "Manfaat Menulis Jurnal Harian Anak",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Sabtu 26/12 19:00"
+  },
+  "31da7183b8": {
+   "nama": "Map Kancing Karakter",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Minggu 27/12 07:00"
+  },
+  "ce07c7728a": {
+   "nama": "Notebook Capybara",
+   "status": "baru",
+   "gagal": 0,
+   "waktu_tayang": "Minggu 27/12 12:00"
   }
  },
  "error_terkirim": [
@@ -1334,7 +1442,7 @@
   "c1cabff3",
   "cb6d832e"
  ],
- "cek_foto": "20/12/2026",
+ "cek_foto": "21/12/2026",
  "reel_dirender": {
   "5": true,
   "6": true,
