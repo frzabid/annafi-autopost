@@ -1336,9 +1336,20 @@
   },
   "7d4c5ae152": {
    "nama": "Makna Kasih Sayang Di Hari Ibu",
-   "status": "baru",
+   "status": "menunggu",
    "gagal": 0,
-   "waktu_tayang": "Selasa 22/12 19:00"
+   "waktu_tayang": "Selasa 22/12 19:00",
+   "poster": "7d4c5ae152-8e2864923a-1.jpg",
+   "slides": [
+    "7d4c5ae152-8e2864923a-1.jpg",
+    "7d4c5ae152-8e2864923a-2.jpg",
+    "7d4c5ae152-8e2864923a-3.jpg",
+    "7d4c5ae152-8e2864923a-4.jpg",
+    "7d4c5ae152-8e2864923a-5.jpg",
+    "7d4c5ae152-8e2864923a-6.jpg"
+   ],
+   "sumber_gambar": "",
+   "hash": "8e2864923a"
   },
   "dbeee3a5f5": {
    "nama": "Buku Tulis Vision Bigboss 38",
@@ -1442,7 +1453,7 @@
   "c1cabff3",
   "cb6d832e"
  ],
- "cek_foto": "21/12/2026",
+ "cek_foto": "22/12/2026",
  "reel_dirender": {
   "5": true,
   "6": true,
