@@ -1336,7 +1336,7 @@
   },
   "7d4c5ae152": {
    "nama": "Makna Kasih Sayang Di Hari Ibu",
-   "status": "menunggu",
+   "status": "terlewat",
    "gagal": 0,
    "waktu_tayang": "Selasa 22/12 19:00",
    "poster": "7d4c5ae152-8e2864923a-1.jpg",
@@ -1365,9 +1365,20 @@
   },
   "af7cd2930a": {
    "nama": "Cara Menata Ruang Belajar Di Rumah",
-   "status": "baru",
+   "status": "menunggu",
    "gagal": 0,
-   "waktu_tayang": "Rabu 23/12 19:00"
+   "waktu_tayang": "Rabu 23/12 19:00",
+   "poster": "af7cd2930a-6fff576fc2-1.jpg",
+   "slides": [
+    "af7cd2930a-6fff576fc2-1.jpg",
+    "af7cd2930a-6fff576fc2-2.jpg",
+    "af7cd2930a-6fff576fc2-3.jpg",
+    "af7cd2930a-6fff576fc2-4.jpg",
+    "af7cd2930a-6fff576fc2-5.jpg",
+    "af7cd2930a-6fff576fc2-6.jpg"
+   ],
+   "sumber_gambar": "",
+   "hash": "6fff576fc2"
   },
   "306330c31f": {
    "nama": "Gunting Kenko sc-828",
