@@ -1406,7 +1406,7 @@
   },
   "800750650c": {
    "nama": "Selamat Hari Raya Natal Bersama Keluarga",
-   "status": "menunggu",
+   "status": "terlewat",
    "gagal": 0,
    "waktu_tayang": "Jumat 25/12 19:00",
    "poster": "800750650c-a5f6184fd5-1.jpg",
@@ -1434,9 +1434,20 @@
   },
   "8b3150398c": {
    "nama": "Manfaat Menulis Jurnal Harian Anak",
-   "status": "baru",
+   "status": "menunggu",
    "gagal": 0,
-   "waktu_tayang": "Sabtu 26/12 19:00"
+   "waktu_tayang": "Sabtu 26/12 19:00",
+   "poster": "8b3150398c-f41167dd93-1.jpg",
+   "slides": [
+    "8b3150398c-f41167dd93-1.jpg",
+    "8b3150398c-f41167dd93-2.jpg",
+    "8b3150398c-f41167dd93-3.jpg",
+    "8b3150398c-f41167dd93-4.jpg",
+    "8b3150398c-f41167dd93-5.jpg",
+    "8b3150398c-f41167dd93-6.jpg"
+   ],
+   "sumber_gambar": "",
+   "hash": "f41167dd93"
   },
   "31da7183b8": {
    "nama": "Map Kancing Karakter",
@@ -1474,7 +1485,7 @@
   "c1cabff3",
   "cb6d832e"
  ],
- "cek_foto": "25/12/2026",
+ "cek_foto": "26/12/2026",
  "reel_dirender": {
   "5": true,
   "6": true,
