@@ -1555,9 +1555,19 @@
   },
   "d4b25c08bb": {
    "nama": "Selamat Menyambut Tahun Baru 2027",
-   "status": "baru",
+   "status": "menunggu",
    "gagal": 0,
-   "waktu_tayang": "Jumat 01/01 19:00"
+   "waktu_tayang": "Jumat 01/01 19:00",
+   "poster": "d4b25c08bb-f3911ce88f-1.jpg",
+   "slides": [
+    "d4b25c08bb-f3911ce88f-1.jpg",
+    "d4b25c08bb-f3911ce88f-2.jpg",
+    "d4b25c08bb-f3911ce88f-3.jpg",
+    "d4b25c08bb-f3911ce88f-4.jpg",
+    "d4b25c08bb-f3911ce88f-5.jpg"
+   ],
+   "sumber_gambar": "",
+   "hash": "f3911ce88f"
   },
   "addf4b1b35": {
    "nama": "Binder Joyko B5 Pastel / Biasa",
