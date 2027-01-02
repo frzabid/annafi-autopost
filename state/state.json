@@ -1583,7 +1583,7 @@
   },
   "a1c2fbd6ea": {
    "nama": "Tips Merawat Buku Catatan Agar Awet",
-   "status": "menunggu",
+   "status": "terlewat",
    "gagal": 0,
    "waktu_tayang": "Sabtu 02/01 19:00",
    "poster": "a1c2fbd6ea-399bcd5c11-1.jpg",
@@ -1633,7 +1633,7 @@
   "c1cabff3",
   "cb6d832e"
  ],
- "cek_foto": "02/01/2027",
+ "cek_foto": "03/01/2027",
  "reel_dirender": {
   "5": true,
   "6": true,
